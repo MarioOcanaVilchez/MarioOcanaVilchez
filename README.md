@@ -109,13 +109,14 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
       <h3>🏋️‍♂️ <a href="https://github.com/MarioOcanaVilchez/Api-Gym">Api-Gym (CrossFit WOD API)</a></h3>
       <p><strong>API RESTful para gestión de entrenamientos, atletas y marcas personales.</strong></p>
       <ul>
-        <li>Desarrollada con <strong>Node.js, Express 5 y TypeScript</strong> siguiendo arquitectura por capas (rutas versionadas <code>/api/v1</code>, controladores, servicios y acceso a datos).</li>
+        <li>Desarrollada con <strong>Node.js, Express 5 y TypeScript</strong> con persistencia en base de datos de grafos <strong>Neo4j</strong> siguiendo arquitectura por capas (rutas versionadas <code>/api/v1</code>, controladores, servicios y acceso a datos).</li>
         <li>Documentación interactiva completa bajo el estándar <strong>OpenAPI 3.0 (Swagger UI)</strong>.</li>
         <li>Optimización de respuestas mediante caché en memoria (<code>apicache</code>), seguridad con <code>helmet</code> y control de acceso por API Key.</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
         <img src="https://img.shields.io/badge/Express_5-000000?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white" />
         <img src="https://img.shields.io/badge/Swagger_OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black" />
         <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
       </p>
