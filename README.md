@@ -7,7 +7,7 @@
   </p>
 
   <p align="center">
-    <a href="https://mario-ocana-vilchez-web-presentacion.netlify.app">
+    <a href="https://mario-ocana-vilchez-web-porfolio.netlify.app">
       <img src="https://img.shields.io/badge/🌐%20Ver%20Web%20Porfolio-06b6d4?style=for-the-badge&logoColor=white" alt="Web Porfolio" />
     </a>
     <a href="mailto:marioocana1107@gmail.com">
@@ -29,7 +29,7 @@
 Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MVC**, **Singleton**), optimizar consultas y bases de datos relacionales/NoSQL e integrar soluciones modernas como **Inteligencia Artificial local (LLMs & RAG)** y documentación interactiva con **OpenAPI / Swagger**.
 
 - 🎯 **Objetivo actual:** Incorporarme como **Desarrollador Junior (Full-Stack / Backend / Multiplataforma)** donde aportar valor desde el primer día y seguir creciendo en equipo.
-- 🌐 **Porfolio Web Interactivo:** [mario-ocana-vilchez-web-presentacion.netlify.app](https://mario-ocana-vilchez-web-presentacion.netlify.app)
+- 🌐 **Porfolio Web Interactivo:** [mario-ocana-vilchez-web-porfolio.netlify.app](https://mario-ocana-vilchez-web-porfolio.netlify.app)
 - 📫 **Contacto directo:** [marioocana1107@gmail.com](mailto:marioocana1107@gmail.com)
 
 ---
