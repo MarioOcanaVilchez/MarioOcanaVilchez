@@ -22,26 +22,26 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
 ¡Hola! Soy **Mario Ocaña Vílchez**, desarrollador de software enfocado en la creación de **aplicaciones web Full-Stack**, **APIs RESTful** y **aplicaciones móviles multiplataforma**.
 
 Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MVC**, **Singleton**), optimizar consultas y bases de datos relacionales/NoSQL e integrar soluciones modernas como **Inteligencia Artificial local (LLMs & RAG)** y documentación interactiva con **OpenAPI / Swagger**.
 
-- 🎯 **Objetivo actual:** Incorporarme como **Desarrollador Junior (Full-Stack / Backend / Multiplataforma)** donde aportar valor desde el primer día y seguir creciendo en equipo.
-- 🌐 **Porfolio Web Interactivo:** [mario-ocana-vilchez-web-porfolio.netlify.app](https://mario-ocana-vilchez-web-porfolio.netlify.app)
-- 📫 **Contacto directo:** [marioocana1107@gmail.com](mailto:marioocana1107@gmail.com)
+-  **Objetivo actual:** Incorporarme como **Desarrollador Junior (Full-Stack / Backend / Multiplataforma)** donde aportar valor desde el primer día y seguir creciendo en equipo.
+-  **Porfolio Web Interactivo:** [mario-ocana-vilchez-web-porfolio.netlify.app](https://mario-ocana-vilchez-web-porfolio.netlify.app)
+-  **Contacto directo:** [marioocana1107@gmail.com](mailto:marioocana1107@gmail.com)
 
 ---
 
-## 🛠️ Stack Tecnológico
+##  Stack Tecnológico
 
 <table align="center" width="100%">
   <thead>
     <tr>
-      <th align="center" width="33%">🎨 Frontend</th>
-      <th align="center" width="33%">⚙️ Backend</th>
-      <th align="center" width="33%">🗄️ Bases de Datos</th>
+      <th align="center" width="33%"> Frontend</th>
+      <th align="center" width="33%"> Backend</th>
+      <th align="center" width="33%"> Bases de Datos</th>
     </tr>
   </thead>
   <tbody>
@@ -52,21 +52,24 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-plain.svg" width="42" height="42" alt="CSS3" title="CSS3" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg" width="42" height="42" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-plain.svg" width="42" height="42" alt="Flutter" title="Flutter" />&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-plain.svg" width="42" height="42" alt="Dart" title="Dart" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-plain.svg" width="42" height="42" alt="Angular" title="Angular" />
         <br/><br/>
         <code>HTML5</code> · <code>CSS3</code> · <code>JavaScript</code><br/>
-        <code>Flutter</code> · <code>Angular</code>
+        <code>Flutter</code> · <code>Angular</code> · <code>Dart</code>
         <br/><br/>
       </td>
       <td align="center">
         <br/>
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="42" height="42" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-plain.svg" width="42" height="42" alt="Java" title="Java" />&nbsp;&nbsp;
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-plain.svg" width="42" height="42" alt="Dart" title="Dart" />&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="42" height="42" alt="Java" title="Spring Boot" />&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Java" title="Node.js" />&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="42" height="42" alt="Java" title="Express" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" width="42" height="42" alt="Python" title="Python" />
         <br/><br/>
-        <code>TypeScript</code> · <code>Java</code><br/>
-        <code>Dart</code> · <code>Python</code>
+        <code>TypeScript</code> · <code>Java</code> · <code>Spring Boot</code><br/>
+        <code>Python</code> · <code>Node.js</code> · <code>Express</code>
         <br/><br/>
       </td>
       <td align="center">
@@ -74,9 +77,10 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="42" height="42" alt="MySQL" title="MySQL" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" width="42" height="42" alt="Firebase" title="Firebase" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="42" height="42" alt="OracleDB" title="OracleDB" />&nbsp;&nbsp;
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="42" height="42" alt="OracleDB" title="MongoDB" />&nbsp;&nbsp;
         <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/neo4j/neo4j-plain.svg" width="42" height="42" alt="Neo4j" title="Neo4j" />
         <br/><br/>
-        <code>MySQL</code> · <code>Firebase</code><br/>
+        <code>MySQL</code> · <code>Firebase</code> · <code>MongoDB</code><br/>
         <code>OracleDB</code> · <code>Neo4j</code>
         <br/><br/>
       </td>
@@ -86,12 +90,12 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
 
 ---
 
-## 🚀 Proyectos Destacados
+##  Proyectos Destacados
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛍️ <a href="https://github.com/MarioOcanaVilchez/Fernanpop">Fernanpop</a></h3>
+      <h3> <a href="https://github.com/MarioOcanaVilchez/Fernanpop">Fernanpop</a></h3>
       <p><strong>Plataforma web C2C de compraventa de segunda mano con Asistente IA integrado.</strong></p>
       <ul>
         <li>Arquitectura Java/JSP (Jakarta EE) con persistencia <strong>MySQL (JDBC + DAO)</strong>.</li>
@@ -106,7 +110,7 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🏋️‍♂️ <a href="https://github.com/MarioOcanaVilchez/Api-Gym">Api-Gym (CrossFit WOD API)</a></h3>
+      <h3> <a href="https://github.com/MarioOcanaVilchez/Api-Gym">Api-Gym (CrossFit WOD API)</a></h3>
       <p><strong>API RESTful para gestión de entrenamientos, atletas y marcas personales.</strong></p>
       <ul>
         <li>Desarrollada con <strong>Node.js, Express 5 y TypeScript</strong> con persistencia en base de datos de grafos <strong>Neo4j</strong> siguiendo arquitectura por capas (rutas versionadas <code>/api/v1</code>, controladores, servicios y acceso a datos).</li>
@@ -124,7 +128,7 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>📰 <a href="https://github.com/MarioOcanaVilchez/Portal-de-noticias">Portal de Noticias</a></h3>
+      <h3> <a href="https://github.com/MarioOcanaVilchez/Portal-de-noticias">Portal de Noticias</a></h3>
       <p><strong>Aplicación multiplataforma de noticias en tiempo real con Flutter.</strong></p>
       <ul>
         <li>Consumo asíncrono de la API REST de <strong>GNews</strong> con inyección segura de credenciales por variables de entorno (<code>--dart-define</code>).</li>
@@ -138,7 +142,7 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>💬 <a href="https://github.com/MarioOcanaVilchez/AppMensajeria">AppMensajeria</a></h3>
+      <h3> <a href="https://github.com/MarioOcanaVilchez/AppMensajeria">AppMensajeria</a></h3>
       <p><strong>Sistema de mensajería individual y grupal con persistencia híbrida.</strong></p>
       <ul>
         <li>Implementación de los patrones <strong>DAO y Singleton</strong> en Java conectando con base de datos <strong>MySQL</strong> optimizada mediante índices.</li>
@@ -156,7 +160,7 @@ Me apasiona construir software con arquitecturas limpias (patrones **DAO**, **MV
 
 ---
 
-## 📊 Estadísticas y Lenguajes Principales
+##  Estadísticas y Lenguajes Principales
 
 <div align="center">
   <img width="49%" src="./assets/stats.svg" alt="Resumen Técnico" />
